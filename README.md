@@ -7,7 +7,7 @@ It include sections like header/name, about, skills list, experience table, proj
 ---
 
 # Live Demo
-👉 https://<rohit3300>.github.io/<repository-name>/
+https://rohit3300.github.io/resume-single-page-html/single-page-resume.html
 
 ---
 
